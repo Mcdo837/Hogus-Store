@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Hogus Store</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../images/logo.png" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="../images/logo.png" alt="Hogus Store Logo" width="150px" class="logo">
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="links-container">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link">Products</a>
+            <a href="../about.html" class="nav-link">About</a>
+            <a href="../contact.html" class="nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main class="products-page">
+        <center>
+        <section class="products-hero">
+            <div class="products-hero-content">
+                <p class="eyebrow">Shop the latest</p>
+                <h1>Discover premium tech products</h1>
+                <p>Browse our collection of gadgets, accessories, and essential electronics made for modern living.</p>
+            </div>
+            <div class="search-bar-wrap">
+                <input type="text" id="searchInput" placeholder="Search products...">
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="product-grid products-grid">
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <img src="../images/product1.jpg" alt="Product 1" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smart Headphones</h3>
+                        <p class="product-description">Immersive sound, noise cancellation, and all-day comfort.</p>
+                        <p>$99.99</p>
+                        <a href="#" class="product-button">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <img src="../images/product2.jpg" alt="Product 2" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gaming Keyboard</h3>
+                        <p class="product-description">Fast response and RGB lighting built for serious play.</p>
+                        <p>$149.99</p>
+                        <a href="#" class="product-button">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <img src="../images/product3.jpg" alt="Product 3" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wireless Mouse</h3>
+                        <p class="product-description">Precision control with a sleek ergonomic design.</p>
+                        <p>$79.99</p>
+                        <a href="#" class="product-button">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <img src="../images/product4.jpg" alt="Product 4" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Portable Speaker</h3>
+                        <p class="product-description">Rich bass and crystal-clear audio wherever you go.</p>
+                        <p>$129.99</p>
+                        <a href="#" class="product-button">Add to Cart</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-container">
+                        <img src="../images/product5.jpg" alt="Product 5" class="product-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>USB-C Charger</h3>
+                        <p class="product-description">High-speed charging for your laptop and mobile devices.</p>
+                        <p>$49.99</p>
+                        <a href="#" class="product-button">Add to Cart</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        </center>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <h3>Hogus Store</h3>
+            <p>Smart technology for modern living.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <a href="../index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="../contact.html">Contact</a>
+        </div>
+    </footer>
+
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const cards = document.querySelectorAll('.products-grid .product-card');
+
+        searchInput.addEventListener('input', () => {
+            const term = searchInput.value.toLowerCase();
+
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                card.style.display = text.includes(term) ? 'flex' : 'none';
+            });
+        });
+    </script>
+    <script src="../js/site.js"></script>
+</body>
+</html>
