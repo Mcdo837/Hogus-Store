@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Hogus Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <div class="dashboard-lock-overlay active" id="dashboardLock" aria-hidden="false">
+        <div class="lock-card">
+            <h2>Hogus Admin Login</h2>
+            <p>Enter the Hogus admin identity to unlock the dashboard.</p>
+            <input id="dashboardAdminUser" type="text" placeholder="hogus 1234">
+            <input id="dashboardAdminPass" type="password" placeholder="Passphrase">
+            <button id="dashboardUnlockBtn">Unlock Dashboard</button>
+            <p class="lock-message" id="dashboardLockMessage"></p>
+        </div>
+    </div>
+    <header class="dashboard-header">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Hogus Store Logo" width="150px" class="logo">
+        </div>
+        <div class="dashboard-title">
+            <h1>Hogus Demo Dashboard</h1>
+            <p>Admin and business overview for the demo shop.</p>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard-panel admin-panel">
+            <h2>Admin Console</h2>
+            <p>Product management will be added here in the future.</p>
+            <div class="dashboard-actions">
+                <button disabled>Add Product</button>
+                <button disabled>Edit Product</button>
+                <button disabled>Delete Product</button>
+            </div>
+        </section>
+
+        <section class="dashboard-panel user-panel">
+            <h2>Sales Analysis</h2>
+            <div class="dashboard-cards">
+                <div class="stat-card">
+                    <h3>Total Orders</h3>
+                    <p>124</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Revenue</h3>
+                    <p>$12,450</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Returning Customers</h3>
+                    <p>38%</p>
+                </div>
+            </div>
+            <div class="analysis-chart">
+                <div class="chart-bar high" style="height: 72%;"><span>Week 1</span></div>
+                <div class="chart-bar medium" style="height: 56%;"><span>Week 2</span></div>
+                <div class="chart-bar low" style="height: 42%;"><span>Week 3</span></div>
+                <div class="chart-bar medium" style="height: 64%;"><span>Week 4</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer dashboard-footer">
+        <div>
+            <h3>Hogus Store</h3>
+            <p>Demo dashboard access only.</p>
+        </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
